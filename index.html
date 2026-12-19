@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Nhịp Ca · Hỗ trợ · Support</title>
+  <style>
+    :root {
+      --canvas: #f3f5fb;
+      --panel: #fff;
+      --text: #18203b;
+      --muted: #4b5671;
+      --edge: #d9dfee;
+      --accent: #3c40aa;
+      --soft: #e8eafd;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --canvas: #0d1327;
+        --panel: #171e34;
+        --text: #f0f2ff;
+        --muted: #c3cce6;
+        --edge: #313958;
+        --accent: #bcbfff;
+        --soft: #252d54;
+      }
+    }
+    * { box-sizing: border-box }
+    body {
+      margin: 0;
+      font: 1rem/1.65 system-ui, -apple-system, sans-serif;
+      background: var(--canvas);
+      color: var(--text);
+      overflow-wrap: anywhere;
+    }
+    #en, #en:target ~ #vi { display: none }
+    #en:target { display: block }
+    main { max-width: 48rem; margin: auto; padding: 0 clamp(1rem, 4vw, 2rem) }
+    nav, footer {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1.5rem 0;
+    }
+    nav a { text-decoration: none }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: .75rem;
+      font-size: 1.3rem;
+      font-weight: 750;
+      color: var(--text);
+    }
+    .symbol {
+      width: 2.6rem;
+      height: 2.6rem;
+      border-radius: 30%;
+      background:
+        radial-gradient(circle at 69% 32%, #313673 0 14%, transparent 15%),
+        radial-gradient(circle at 62% 39%, #fffbde 0 18%, transparent 19%),
+        radial-gradient(ellipse 80% 63% at 25% 107%, #9ccfff 0 69%, transparent 70%),
+        radial-gradient(ellipse 80% 70% at 90% 102%, #727fe5 0 69%, transparent 70%),
+        #313673;
+    }
+    .language {
+      padding: .5rem 1rem;
+      border: 1px solid var(--edge);
+      background: var(--panel);
+      border-radius: 2rem;
+    }
+    article { border-radius: 1.4rem; background: var(--panel); overflow: hidden }
+    header, section { padding: clamp(1rem, 5vw, 2rem) }
+    header { color: #fff; background: linear-gradient(120deg, #24265e, #444bb9) }
+    header p { color: #e9ebff }
+    header time { color: #ffe6a2 }
+    h1, h2 { line-height: 1.3; margin: 0 0 .6rem; text-wrap: balance }
+    h1 { font-size: clamp(1.65rem, 5vw, 2.1rem) }
+    h2 { font-size: 1.18rem }
+    p { margin: .5rem 0 0; color: var(--muted) }
+    section + section { border-top: 1px solid var(--edge) }
+    .contact { background: var(--soft) }
+    .contact a { display: inline-block; max-width: 100%; margin-top: .75rem }
+    a { color: var(--accent); font-weight: 650; text-underline-offset: .22em }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: .2rem }
+    footer { color: var(--muted); font-size: .95rem }
+  </style>
+</head>
+<body>
+<main id="en" lang="en">
+  <nav aria-label="Navigation">
+    <a class="brand" href="./#en"><span class="symbol" aria-hidden="true"></span>Nhịp Ca</a>
+    <a class="language" lang="vi" href="#vi">Tiếng Việt</a>
+  </nav>
+  <article>
+    <header>
+      <h1>Nhịp Ca support</h1>
+      <p>Plan shifts, set a rotation and check hours on iPhone or iPad. Your personal schedule works offline.</p>
+    </header>
+    <section>
+      <h2>How do I add or change a shift?</h2>
+      <p>In <strong>Calendar</strong>, choose a date and tap <strong>Add shift</strong>. Pick a template, adjust the start, end and break in minutes, then tap <strong>Save</strong>. Tap a saved shift to edit or remove it.</p>
+      <p>To make a reusable shift, open <strong>Shifts</strong> and tap <strong>New template</strong>. Changes to a template only apply to future assignments.</p>
+    </section>
+    <section>
+      <h2>Why do two shifts conflict?</h2>
+      <p>You can schedule multiple shifts on one date if they do not overlap. If the previous night shift ends at 06:00, the next can start at 06:00. A <strong>Day off</strong> can still include the end of an overnight shift that began the previous day.</p>
+    </section>
+    <section>
+      <h2>How do I repeat my schedule?</h2>
+      <p>In <strong>Rotation</strong>, tap a day to change or remove it, or use <strong>Add day</strong>. Build a pattern of up to 28 days. Select a range of up to 366 days, preview the results, then apply.</p>
+      <p>Occupied dates and conflicting shifts are skipped while the pattern continues on schedule. <strong>Undo last rotation</strong> removes only the assignments from that batch that you have not edited individually.</p>
+    </section>
+    <section>
+      <h2>Which month includes an overnight shift?</h2>
+      <p><strong>+1</strong> marks an end time on the following day. A shift from 22:00 to 06:00 with a 45-minute break counts as 7 hours 15 minutes on its start date, even across months. Planned hours use scheduled clock times without daylight-saving adjustments.</p>
+    </section>
+    <section>
+      <h2>How can I print or share my roster?</h2>
+      <p>In <strong>Hours</strong>, choose a month with assignments. Tap <strong>Preview and save PDF</strong>, then <strong>Save file</strong>. Open the PDF in Files to print or share. Personal shift notes are excluded.</p>
+    </section>
+    <section>
+      <h2>Where can I erase my schedule?</h2>
+      <p>Tap the gear to open <strong>Settings</strong>, then select <strong>Erase all data</strong> and confirm. This permanently clears the roster and personal templates and restores the default rotation. You manage backups and exported files separately.</p>
+    </section>
+    <section class="contact">
+      <h2>Need more help?</h2>
+      <p>Please include your iOS version, the app version shown in Settings and the steps to reproduce the issue. Hide private details in any screenshots.</p>
+      <a href="mailto:nguyenthidong6792@icloud.com">nguyenthidong6792@icloud.com</a>
+    </section>
+  </article>
+  <footer><span>Nhịp Ca</span><a href="privacy.html#en">Privacy policy</a></footer>
+</main>
+<main id="vi" lang="vi">
+  <nav aria-label="Điều hướng">
+    <a class="brand" href="./#vi"><span class="symbol" aria-hidden="true"></span>Nhịp Ca</a>
+    <a class="language" lang="en" href="#en">English</a>
+  </nav>
+  <article>
+    <header>
+      <h1>Hỗ trợ Nhịp Ca</h1>
+      <p>Xếp ca làm việc, đặt chu kỳ và tính giờ trên iPhone hoặc iPad. Lịch cá nhân dùng được ngay khi ngoại tuyến.</p>
+    </header>
+    <section>
+      <h2>Làm sao để thêm hoặc đổi ca?</h2>
+      <p>Trong <strong>Lịch</strong>, chọn ngày rồi chạm <strong>Thêm ca</strong>. Chọn một mẫu, chỉnh giờ vào, giờ ra và số phút nghỉ rồi chạm <strong>Lưu</strong>. Chạm vào một ca đã xếp để sửa hoặc xóa.</p>
+      <p>Để tạo mẫu riêng, mở <strong>Mẫu ca</strong> rồi chọn <strong>Tạo mẫu ca</strong>. Thay đổi mẫu chỉ áp dụng cho lần xếp sau.</p>
+    </section>
+    <section>
+      <h2>Vì sao có ca bị trùng giờ?</h2>
+      <p>Bạn có thể xếp nhiều ca cùng ngày nếu các khoảng giờ tách nhau. Nếu ca đêm hôm trước kết thúc lúc 06:00, ca tiếp theo có thể bắt đầu từ 06:00. Ngày đánh dấu <strong>Nghỉ</strong> vẫn cho phép ca đêm từ hôm trước kết thúc trong ngày này.</p>
+    </section>
+    <section>
+      <h2>Xếp lịch lặp như thế nào?</h2>
+      <p>Trong <strong>Chu kỳ</strong>, chạm từng ngày để thay đổi hoặc gỡ, hoặc chọn <strong>Thêm ngày</strong>. Mỗi chu kỳ có tối đa 28 ngày. Chọn khoảng lặp tối đa 366 ngày, xem trước rồi áp dụng.</p>
+      <p>Ứng dụng bỏ qua ngày đã có lịch và ca chồng giờ mà vẫn giữ thứ tự chu kỳ. <strong>Hoàn tác lần xếp gần nhất</strong> chỉ gỡ những mục trong lần xếp đó mà bạn chưa sửa riêng.</p>
+    </section>
+    <section>
+      <h2>Giờ ca đêm được tính vào tháng nào?</h2>
+      <p>Giờ ra kèm dấu <strong>+1</strong> là giờ của ngày hôm sau. Ca từ 22:00 đến 06:00 nghỉ 45 phút được tính 7 giờ 15 phút vào ngày bắt đầu, kể cả khi sang tháng mới. Giờ dự kiến dựa trên giờ ghi trong lịch, bỏ qua thay đổi giờ mùa hè.</p>
+    </section>
+    <section>
+      <h2>Làm sao để in hoặc gửi lịch?</h2>
+      <p>Trong <strong>Giờ làm</strong>, chọn tháng có lịch, chạm <strong>Xem và lưu PDF</strong> rồi <strong>Lưu tệp</strong>. Mở PDF trong ứng dụng Tệp để in hoặc gửi. Nhịp Ca bỏ qua ghi chú cá nhân khi tạo PDF.</p>
+    </section>
+    <section>
+      <h2>Tôi có thể xóa lịch cá nhân ở đâu?</h2>
+      <p>Chạm biểu tượng bánh răng để mở <strong>Cài đặt</strong>, chọn <strong>Xóa toàn bộ dữ liệu</strong> rồi xác nhận. Thao tác này xóa lịch và mẫu ca cá nhân, khôi phục chu kỳ mặc định và không thể hoàn tác. Bạn quản lý bản sao lưu và tệp đã xuất riêng.</p>
+    </section>
+    <section class="contact">
+      <h2>Bạn cần trợ giúp?</h2>
+      <p>Bạn có thể gửi phiên bản iOS, phiên bản Nhịp Ca trong Cài đặt và các bước gặp lỗi. Hãy ẩn thông tin cá nhân trong ảnh chụp trước khi gửi.</p>
+      <a href="mailto:nguyenthidong6792@icloud.com">nguyenthidong6792@icloud.com</a>
+    </section>
+  </article>
+  <footer><span>Nhịp Ca</span><a href="privacy.html#vi">Quyền riêng tư</a></footer>
+</main>
+</body>
+</html>

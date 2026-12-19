@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Nhịp Ca · Quyền riêng tư · Privacy</title>
+  <style>
+    :root {
+      --canvas: #f3f5fb;
+      --panel: #fff;
+      --text: #18203b;
+      --muted: #4b5671;
+      --edge: #d9dfee;
+      --accent: #3c40aa;
+      --soft: #e8eafd;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --canvas: #0d1327;
+        --panel: #171e34;
+        --text: #f0f2ff;
+        --muted: #c3cce6;
+        --edge: #313958;
+        --accent: #bcbfff;
+        --soft: #252d54;
+      }
+    }
+    * { box-sizing: border-box }
+    body {
+      margin: 0;
+      font: 1rem/1.65 system-ui, -apple-system, sans-serif;
+      background: var(--canvas);
+      color: var(--text);
+      overflow-wrap: anywhere;
+    }
+    #en, #en:target ~ #vi { display: none }
+    #en:target { display: block }
+    main { max-width: 48rem; margin: auto; padding: 0 clamp(1rem, 4vw, 2rem) }
+    nav, footer {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1.5rem 0;
+    }
+    nav a { text-decoration: none }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: .75rem;
+      font-size: 1.3rem;
+      font-weight: 750;
+      color: var(--text);
+    }
+    .symbol {
+      width: 2.6rem;
+      height: 2.6rem;
+      border-radius: 30%;
+      background:
+        radial-gradient(circle at 69% 32%, #313673 0 14%, transparent 15%),
+        radial-gradient(circle at 62% 39%, #fffbde 0 18%, transparent 19%),
+        radial-gradient(ellipse 80% 63% at 25% 107%, #9ccfff 0 69%, transparent 70%),
+        radial-gradient(ellipse 80% 70% at 90% 102%, #727fe5 0 69%, transparent 70%),
+        #313673;
+    }
+    .language {
+      padding: .5rem 1rem;
+      border: 1px solid var(--edge);
+      background: var(--panel);
+      border-radius: 2rem;
+    }
+    article { border-radius: 1.4rem; background: var(--panel); overflow: hidden }
+    header, section { padding: clamp(1rem, 5vw, 2rem) }
+    header { color: #fff; background: linear-gradient(120deg, #24265e, #444bb9) }
+    header p { color: #e9ebff }
+    header time { color: #ffe6a2 }
+    h1, h2 { line-height: 1.3; margin: 0 0 .6rem; text-wrap: balance }
+    h1 { font-size: clamp(1.65rem, 5vw, 2.1rem) }
+    h2 { font-size: 1.18rem }
+    p { margin: .5rem 0 0; color: var(--muted) }
+    section + section { border-top: 1px solid var(--edge) }
+    .contact { background: var(--soft) }
+    .contact a { display: inline-block; max-width: 100%; margin-top: .75rem }
+    a { color: var(--accent); font-weight: 650; text-underline-offset: .22em }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: .2rem }
+    footer { color: var(--muted); font-size: .95rem }
+  </style>
+</head>
+<body>
+<main id="en" lang="en">
+  <nav aria-label="Navigation">
+    <a class="brand" href="./#en"><span class="symbol" aria-hidden="true"></span>Nhịp Ca</a>
+    <a class="language" lang="vi" href="#vi">Tiếng Việt</a>
+  </nav>
+  <article>
+    <header>
+      <h1>Nhịp Ca privacy policy</h1>
+      <time datetime="2026-12-19">Effective December 19, 2026</time>
+      <p>Nhịp Ca is a personal shift planner for iPhone and iPad. The app works offline and requires no account.</p>
+    </header>
+    <section>
+      <h2>Information received by the developer</h2>
+      <p>The developer does not collect, track, share or sell app usage data. Nhịp Ca includes no advertising or analytics services. Planning shifts requires no access to your system calendar, contacts or location.</p>
+    </section>
+    <section>
+      <h2>Schedule, templates and notes</h2>
+      <p>Dates, shift times, breaks, notes, templates and rotation patterns stay in the app’s private storage on your device. Nhịp Ca uses them to show your schedule, check for conflicts, calculate totals and prepare PDFs. Device backups may include these records depending on your settings.</p>
+    </section>
+    <section>
+      <h2>Files you export</h2>
+      <p>Exported PDFs include your schedule, shift names, times and totals. Individual shift notes are excluded. You choose the destination and recipients. The developer receives no copy. If you choose a storage or sharing service, that service’s own policy applies to the file.</p>
+    </section>
+    <section>
+      <h2>Retention and deletion</h2>
+      <p>Your schedule stays on your device until you delete it. You can edit or remove individual entries. To remove your roster, notes and personal templates and restore the default rotation, open <strong>Settings → Erase all data</strong> and confirm.</p>
+      <p>You manage saved PDFs, shared copies and device backups separately.</p>
+    </section>
+    <section>
+      <h2>When you email support</h2>
+      <p>When you choose to send an email, the developer receives your sender address, message and any attachments you provide. These are used only to answer your request. You can ask us to remove the correspondence using the address below.</p>
+    </section>
+    <section class="contact">
+      <h2>Privacy contact</h2>
+      <p>For privacy questions or to request deletion of a support conversation, email us.</p>
+      <a href="mailto:nguyenthidong6792@icloud.com">nguyenthidong6792@icloud.com</a>
+    </section>
+  </article>
+  <footer><span>Nhịp Ca</span><a href="./#en">App support</a></footer>
+</main>
+<main id="vi" lang="vi">
+  <nav aria-label="Điều hướng">
+    <a class="brand" href="./#vi"><span class="symbol" aria-hidden="true"></span>Nhịp Ca</a>
+    <a class="language" lang="en" href="#en">English</a>
+  </nav>
+  <article>
+    <header>
+      <h1>Chính sách quyền riêng tư của Nhịp Ca</h1>
+      <time datetime="2026-12-19">Có hiệu lực từ ngày 19/12/2026</time>
+      <p>Nhịp Ca là ứng dụng lập lịch làm việc cá nhân trên iPhone và iPad. Ứng dụng hoạt động ngoại tuyến và không yêu cầu tạo tài khoản.</p>
+    </header>
+    <section>
+      <h2>Thông tin nhà phát triển nhận được</h2>
+      <p>Nhà phát triển không thu thập, theo dõi, chia sẻ hoặc bán dữ liệu sử dụng ứng dụng. Nhịp Ca không tích hợp quảng cáo hay công cụ phân tích. Bạn có thể sử dụng lịch mà không cấp quyền truy cập Lịch hệ thống, danh bạ hay vị trí.</p>
+    </section>
+    <section>
+      <h2>Lịch, mẫu ca và ghi chú</h2>
+      <p>Ngày làm, giờ làm, thời gian nghỉ, ghi chú, mẫu ca và chu kỳ được lưu trong vùng dữ liệu riêng của ứng dụng trên thiết bị. Nhịp Ca dùng thông tin này để hiển thị lịch, kiểm tra ca trùng, tính tổng giờ và tạo PDF. Tùy cài đặt của bạn, bản sao lưu thiết bị có thể chứa dữ liệu này.</p>
+    </section>
+    <section>
+      <h2>Tệp bạn chủ động xuất</h2>
+      <p>Khi bạn xuất PDF, tệp chứa lịch làm việc, tên ca, thời gian và tổng giờ. Ứng dụng bỏ qua ghi chú riêng của từng ca. Bạn chọn nơi lưu và người nhận. Nhà phát triển không nhận bản sao tệp. Nếu bạn chọn một dịch vụ lưu trữ hoặc chia sẻ, chính sách của dịch vụ đó áp dụng cho tệp.</p>
+    </section>
+    <section>
+      <h2>Thời gian lưu và cách xóa</h2>
+      <p>Lịch cá nhân được giữ trên thiết bị cho đến khi bạn xóa. Bạn có thể mở từng mục để sửa hoặc xóa. Để xóa toàn bộ lịch, ghi chú, mẫu ca cá nhân và khôi phục chu kỳ mặc định, mở <strong>Cài đặt → Xóa toàn bộ dữ liệu</strong> rồi xác nhận.</p>
+      <p>Bạn quản lý riêng các tệp PDF đã lưu, bản đã chia sẻ và bản sao lưu thiết bị.</p>
+    </section>
+    <section>
+      <h2>Khi bạn gửi email hỗ trợ</h2>
+      <p>Chỉ khi bạn chủ động gửi email, nhà phát triển mới nhận được địa chỉ người gửi, nội dung và tệp đính kèm bạn cung cấp. Thông tin này chỉ được dùng để giải đáp yêu cầu. Bạn có thể đề nghị xóa thư hỗ trợ qua địa chỉ bên dưới.</p>
+    </section>
+    <section class="contact">
+      <h2>Liên hệ về quyền riêng tư</h2>
+      <p>Để hỏi về dữ liệu hoặc yêu cầu xóa thư hỗ trợ, vui lòng gửi email đến</p>
+      <a href="mailto:nguyenthidong6792@icloud.com">nguyenthidong6792@icloud.com</a>
+    </section>
+  </article>
+  <footer><span>Nhịp Ca</span><a href="./#vi">Hỗ trợ ứng dụng</a></footer>
+</main>
+</body>
+</html>
